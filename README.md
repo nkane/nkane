@@ -23,11 +23,11 @@ I build software and like figuring out how it works underneath: CPU emulators, g
 
 ## Latest posts ✍️
 <!-- BLOG-POST-LIST:START -->
+- [What a Cosign Signature Does and Doesn&#39;t Prove](https://nkane.dev/posts/2026-12-20-what-a-cosign-signature-does-and-doesnt-prove/)
 - [Chippy: Reverse-Step in Hundreds of Bytes](https://nkane.dev/posts/2026-12-19-chippy-reverse-step-in-hundreds-of-bytes/)
 - [Chippy: A Handoff Doc That Still Said &quot;Start With #449&quot;](https://nkane.dev/posts/2026-12-14-chippy-a-handoff-doc-that-still-said-start-with-449/)
 - [Chippy: When jmp * Means &quot;Wait&quot;, Not &quot;Stop&quot;](https://nkane.dev/posts/2026-12-14-chippy-when-jmp-star-means-wait-not-stop/)
 - [Chippy: Four Commands Tab Never Heard Of](https://nkane.dev/posts/2026-12-12-chippy-four-commands-tab-never-heard-of/)
-- [Chippy: Writing the Blog Rule Down](https://nkane.dev/posts/2026-12-12-chippy-writing-the-blog-rule-down/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [nkane.dev](https://nkane.dev/), plus a few favorites:
