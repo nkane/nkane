@@ -23,11 +23,11 @@ I build software and like figuring out how it works underneath: CPU emulators, g
 
 ## Latest posts ✍️
 <!-- BLOG-POST-LIST:START -->
+- [ShadowMap: Let the Price Decide the Tier](https://nkane.dev/posts/2026-12-25-shadowmap-let-the-price-decide-the-tier/)
 - [ShadowMap: Lookalike Domains Without a Paid API](https://nkane.dev/posts/2026-12-24-shadowmap-lookalike-domains-without-a-paid-api/)
 - [ShadowMap: The Job That Never Came Back](https://nkane.dev/posts/2026-12-23-shadowmap-the-job-that-never-came-back/)
 - [ShadowMap: A Diff Engine That Doesn&#39;t Cry Wolf](https://nkane.dev/posts/2026-12-22-shadowmap-a-diff-engine-that-doesnt-cry-wolf/)
 - [ShadowMap: Prove You Own It Before I Scan It](https://nkane.dev/posts/2026-12-21-shadowmap-prove-you-own-it-before-i-scan-it/)
-- [What a Cosign Signature Does and Doesn&#39;t Prove](https://nkane.dev/posts/2026-12-20-what-a-cosign-signature-does-and-doesnt-prove/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [nkane.dev](https://nkane.dev/), plus a few favorites:
